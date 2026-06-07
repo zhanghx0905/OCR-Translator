@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+last_capture*.png
+ocr_translator.log
+*.tmp
