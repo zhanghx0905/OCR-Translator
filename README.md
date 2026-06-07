@@ -9,13 +9,13 @@
 双击：
 
 ```text
-C:\Users\zhx09\Desktop\RenPyRealtimeTranslator\start_ocr_gui.cmd
+start_ocr_gui.cmd
 ```
 
 或命令行：
 
 ```powershell
-python C:\Users\zhx09\Desktop\RenPyRealtimeTranslator\gui_ocr_translator.py
+python gui_ocr_translator.py
 ```
 
 ## 使用
